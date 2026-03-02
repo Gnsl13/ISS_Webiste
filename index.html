@@ -1,0 +1,412 @@
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+  
+    .centered{
+      position: absolute;
+      top: 0;
+      left:0;
+      width: 100%;
+      //* transform: translate(-50%, -50%); *//
+      background-color: rgba(0,0,0,0.5);
+      color: white;
+      text-align: center;
+     
+      
+      
+    }
+
+
+ </style>
+    
+    <title>ISS Website</title>
+    
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+    
+    <!-- Include Bootstrap JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  </head>
+  
+  <body>
+          <!-- Header with Jumbotron -->
+         
+      <div class="container-fluid bg-dark">   
+       <img class="img-fluid" src="https://media.wired.com/photos/6217b284e15f63f9560fa157/master/pass/Science_iss066e080453.jpg" style="width:100%;">
+       <h1 class="centered">The International Space Station</h1>
+      </div>
+      
+          <!-- Navigation bar -->
+      <nav class="navbar navbar-expand-lg navbar-dark bg-secondary">
+      <a class="navbar-brand">Space Mission</a>
+      <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+    
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav mr-auto">
+          <li class="nav-item active">
+            <a class="nav-link" href="index.html">Home <span class="sr-only">(current)</span></a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="timeline.html">Timeline of the ISS</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="astro-pi.html">Astro Pi</a>
+          </li>
+        </ul>
+      </div>
+      </nav>
+      
+      
+      <!-- General info section -->
+      <div class="container-fluid"> 
+       <div class ="row">
+         <div class="col-md-12">
+           <br>
+           <h2>General Information</h2>
+           <p>The International Space Station (ISS) is a large spacecraft in orbit around the Earth.<p>
+           <p>It's a unique space laboratory where several astronauts and cosmonauts live and work together.</p>
+           <p>Here are a few mind boggling facts and the purpose of the ISS:</p>
+         </div>
+       </div>
+      </div>
+      
+      
+      <!-- Facts, the purpose and key specifications of the ISS-->
+      <div class="container-fluid">
+        <div class="row">
+          <!-- Facts -->
+          <div class="col-sm-6 container-fluid bg-light">
+             
+            
+            <h2>Facts</h2>
+            <p>The space station is bigger than a six bedroom house with sleeping quarters, two bathrooms, a gym, and a 360-degree view bay window!</p> 
+            <p>More than 50 computers control the systems on the space station.</p>
+            <p>In 24 hours the ISS makes 16 orbits of the Earth.</p>
+            <p>Eights spaceships can be docked/connected to the space station at once.</p>
+            <p>The ISS is run on about 1.5 million lines of flight code! About 3 million lines of code on the ground are needed to run the space station.<p>
+          </div>
+          
+          <!-- ISS' purpose -->
+          <div class="col-sm-6 container-fluid bg-dark text-white">
+            <h2>The ISS' purpose</h2>
+            <p>The main purpose of the ISS is to find benifits for humanity.</p>
+            <p>Scientists use the ISS to take photographs, etc. About 3.5 million photographs have been taken and these contribute to research the atmosphere, climate change monitoring of and response to natural disasters such as flooding and volcanic eruptions, studies of light pollution, and much more.</p>
+            <p>The ISS is also used for advancing human health. Researchers from around the world use the International Space Station to address complex human health problems on Earth, studying disease formation, testing medicen and medicenal tools, and examining the inner workings of the human body.</p>
+          </div>
+        </div>
+      </div>  
+          
+      
+      <!-- Crew of ISS -->
+      
+      <div class="container-fluid">
+        <h2>Current Crew Members</h2>
+        <p> Here are the current crew aboard the ISS who are taking part on Expedition 71 of the ISS :</p>
+        <div class="row">
+            <!-- Commander -->
+            <div class="col-md-4">
+              <div class="card">
+                <img src="https://www.nasa.gov/wp-content/uploads/2023/10/jsc2023e052791.jpg" class="card-img-top" alt="Crew Member 1">
+                <div class="card-body">
+                  <h5 class="card-title">Oleg Konenko</h5>
+                  <p class="card-text">Commander</p>
+                  <!-- Button for modal view -->
+                  <button type="button" class="btn btn-info" data-bs-toggle="modal" data-bs-target="#modal2000">
+            View Details
+                  </button>
+                  <!-- Modals for more Detailed Information -->
+                  <div class="modal fade" id="modal2000" tabindex="-1" aria-labelledby="modal2000Label" aria-hidden="true">
+                    <div class="modal-dialog">
+                      <div class="modal-content">
+                        <div class="modal-header">
+                          <h5 class="modal-title" id="modal2000Label">Oleg Konenko</h5>
+                          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                        </div>
+                        <div class="modal-body">
+                          <p>Oleg Konenko is a Russian cosmonaut and astronaut.</p>
+                          <p>He took part in many expeditions aboard the ISS like Expedition 44, 45, 57 and 70 as flight engineer. He is now taking part in Expedition 71 as the commander.</p>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  
+          </div>
+        </div>
+      </div>
+      
+          <!-- Flight engineer -->
+          <div class="col-md-4">
+            <div class="card">
+              <img src="https://www.nasa.gov/wp-content/uploads/2023/10/jsc2023e052792.jpg" class="card-img-top" alt="Crew Member 2">
+              <div class="card-body">
+                <h5 class="card-title">Nikolai Chub</h5>
+                <p class="card-text">Flight engineer</p>
+                <!-- Button for modal view -->
+                <button type="button" class="btn btn-info" data-bs-toggle="modal" data-bs-target="#modal2001">
+          View Details
+                </button>
+                <!-- Modals for more Detailed Information -->
+                <div class="modal fade" id="modal2001" tabindex="-1" aria-labelledby="modal2001Label" aria-hidden="true">
+                  <div class="modal-dialog">
+                    <div class="modal-content">
+                      <div class="modal-header">
+                        <h5 class="modal-title" id="modal2001Label">Nikolai Chub</h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                      </div>
+                      <div class="modal-body">
+                        <p>Nikolai Chub is a Russian cosmonaut/astronaut.</p>
+                        <p>So far he has took part in Expedition 70 and is a flight engineer/commander in Expedition 71.</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                
+                
+              </div>
+            </div>
+          </div>
+          <!-- Flight engineer -->
+          <div class="col-md-4">
+            <div class="card">
+              <img src="https://www.nasa.gov/wp-content/uploads/2024/02/nasa-astronaut-and-soyuz-ms-25-flight-engineer-tracy-dyson-53497239795-o.jpg" class="card-img-top" alt="Crew Member 2">
+              <div class="card-body">
+                <h5 class="card-title">Tracy C. Dyson</h5>
+                <p class="card-text">Flight engineer</p>
+                <!-- Button for modal view -->
+                <button type="button" class="btn btn-info" data-bs-toggle="modal" data-bs-target="#modal2002">
+          View Details
+                </button>
+                <!-- Modals for more Detailed Information -->
+                <div class="modal fade" id="modal2002" tabindex="-1" aria-labelledby="modal2002Label" aria-hidden="true">
+                  <div class="modal-dialog">
+                    <div class="modal-content">
+                      <div class="modal-header">
+                        <h5 class="modal-title" id="modal2002Label">Tracy C. Dyson</h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                      </div>
+                      <div class="modal-body">
+                        <p>Tracy Caldwell Dyson is an American astronaut. She was selected as an astronaut in June 1998.</p>
+                        <p>Caldwell Dyson took part in many expeditions. These incude Expedition 5, 23/24 and now is taking part in Expedition 71 as flight engineer.</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                
+              </div>
+            </div>
+          </div>
+          <!-- Flight engineer -->
+          <div class="col-md-4">
+            <div class="card">
+              <img src="https://www.nasa.gov/wp-content/uploads/2024/02/nasa-astronaut-mike-barratt-poses-for-a-portrait-53154075434-o.jpg" class="card-img-top" alt="Crew Member 2">
+              <div class="card-body">
+                <h5 class="card-title">Mike Barratt</h5>
+                <p class="card-text">Flight engineer</p>
+                <!-- Button for modal view -->
+                <button type="button" class="btn btn-info" data-bs-toggle="modal" data-bs-target="#modal2003">
+          View Details
+                </button>
+                <!-- Modals for more Detailed Information -->
+                <div class="modal fade" id="modal2003" tabindex="-1" aria-labelledby="modal2003Label" aria-hidden="true">
+                  <div class="modal-dialog">
+                    <div class="modal-content">
+                      <div class="modal-header">
+                        <h5 class="modal-title" id="modal2003Label">Mike Barratt</h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                      </div>
+                      <div class="modal-body">
+                        <p>Michael Reed Barratt is an American astronaut. He was selected as an astronaut by NASA in 2000.</p>
+                        <p>Barratt also took part in many Expeditions for NASA on the ISS such as Expedition 19/20, 43 and is taking part in 71.</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                
+              </div>
+            </div>
+          </div>
+          <!-- Flight engineer -->
+          <div class="col-md-4">
+            <div class="card">
+              <img src="https://www.nasa.gov/wp-content/uploads/2024/02/nasa-astronaut-matthew-dominick-poses-for-a-portrait-53154299320-o.jpg" class="card-img-top" alt="Crew Member 2">
+              <div class="card-body">
+                <h5 class="card-title">Matthew Dominick</h5>
+                <p class="card-text">Flight engineer</p>
+                <!-- Button for modal view -->
+                <button type="button" class="btn btn-info" data-bs-toggle="modal" data-bs-target="#modal2004">
+          View Details
+                </button>
+                <!-- Modals for more Detailed Information -->
+                <div class="modal fade" id="modal2004" tabindex="-1" aria-labelledby="modal2004Label" aria-hidden="true">
+                  <div class="modal-dialog">
+                    <div class="modal-content">
+                      <div class="modal-header">
+                        <h5 class="modal-title" id="modal2004Label">Matthew Dominick</h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                      </div>
+                      <div class="modal-body">
+                        <p>Matthew Dominick is an American astronaut and U.S Navy Commander. He was selected as an astronaut in 2017.</p>
+                        <p>He is currently taking part in his first mission on the ISS.</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                
+              </div>
+            </div>
+          </div>
+          <!-- Flight engineer -->
+          <div class="col-md-4">
+            <div class="card">
+              <img src="https://www.nasa.gov/wp-content/uploads/2024/02/nasa-astronaut-jeanette-epps-poses-for-a-portrait-53486935975-o.jpg" class="card-img-top" alt="Crew Member 2">
+              <div class="card-body">
+                <h5 class="card-title">Jeanette Epps</h5>
+                <p class="card-text">Flight engineer</p>
+                <!-- Button for modal view -->
+                <button type="button" class="btn btn-info" data-bs-toggle="modal" data-bs-target="#modal2005">
+          View Details
+                </button>
+                <!-- Modals for more Detailed Information -->
+                <div class="modal fade" id="modal2005" tabindex="-1" aria-labelledby="modal2005Label" aria-hidden="true">
+                  <div class="modal-dialog">
+                    <div class="modal-content">
+                      <div class="modal-header">
+                        <h5 class="modal-title" id="modal2005Label">Jeanette Epps</h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                      </div>
+                      <div class="modal-body">
+                        <p>Jeanette Epps is an American astronaut selected by NASA in 2009.</p>
+                        <p>She is also aboard the ISS on her first Expedition.</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                
+              </div>
+            </div>
+          </div>
+          <!-- Flight engineer -->
+          <div class="col-md-4">
+            <div class="card">
+              <img src="https://www.nasa.gov/wp-content/uploads/2024/02/spacex-crew-8-mission-specialist-alexander-grebenkin-of-roscosmos-53511842654-o.jpg" class="card-img-top" alt="Crew Member 2">
+              <div class="card-body">
+                <h5 class="card-title">Alexander Grebenkin</h5>
+                <p class="card-text">Flight engineer</p>
+                <!-- Button for modal view -->
+                <button type="button" class="btn btn-info" data-bs-toggle="modal" data-bs-target="#modal2007">
+          View Details
+                </button>
+                <!-- Modals for more Detailed Information -->
+                <div class="modal fade" id="modal2007" tabindex="-1" aria-labelledby="modal2007Label" aria-hidden="true">
+                  <div class="modal-dialog">
+                    <div class="modal-content">
+                      <div class="modal-header">
+                        <h5 class="modal-title" id="modal2007Label">Alexandar Grebenkin</h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                      </div>
+                      <div class="modal-body">
+                        <p>Alexandar Grebenkin is a Russian Roscosmos cosmonaut.</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                
+              </div>
+            </div>
+          </div>
+          
+          
+        </div>
+      </div>
+      
+      <!-- Mission alerts -->
+    
+      <div class="container-fluid p-5 my-5 bg-dark text-white">
+        <h1>Current news about the ISS</h1>
+        <h4>Expedition 71</h4>
+        <p>The current ISS crew are now on Expedition 71. Expedition 71 began on April 5, 2024 and ends in September 2024. This crew will explore neuro-degenerative diseases and therapies, space botany, space-caused fluid shifts, and algae-based life support systems.</p>
+        <div class="container-fluid">
+          <h4>More news</h4>
+          <p>If you want more news about the ISS please click the button below:</p>
+          <a href="https://www.nasa.gov/international-space-station/international-space-station-news/" class="btn btn-outline-info">More news</a>
+        </div>  
+      </div>
+      
+      <!-- Carousel -->
+        <div class="container-fluid">
+          <h1>Carousel of The ISS</h1>
+          <p>Here are a few pictures of the ISS:</p>
+        </div>
+        <!-- Carousel -->
+      <div id="demo" class="carousel slide" data-bs-ride="carousel">
+      
+        <!-- Indicators/dots -->
+        <div class="carousel-indicators">
+          <button type="button" data-bs-target="#demo" data-bs-slide-to="0" class="active"></button>
+          <button type="button" data-bs-target="#demo" data-bs-slide-to="1"></button>
+          <button type="button" data-bs-target="#demo" data-bs-slide-to="2"></button>
+        </div>
+        
+        <!-- The slideshow/carousel -->
+        <div class="carousel-inner conatiner-fluid">
+          <div class="carousel-item active">
+            <img src="https://i.natgeofe.com/n/d506d74d-d8ed-4fba-a201-fe2ed2ad497f/1011_4x3.jpg?w=718&h=539" alt="Img of ISS1" class="d-block" style="width:100%">
+          </div>
+          <div class="carousel-item">
+            <img src="https://www.nasa.gov/wp-content/uploads/2023/03/s132-e-012212.jpg" alt="Img of ISS2" class="d-block" style="width:100%">
+          </div>
+          <div class="carousel-item">
+            <img src="https://ichef.bbci.co.uk/news/976/cpsprodpb/F31E/production/_115183226_windosml.jpg.webp" alt="Img of ISS3" class="d-block" style="width:100%">
+          </div>
+        </div>
+        
+        <!-- Left and right controls/icons -->
+        <button class="carousel-control-prev" type="button" data-bs-target="#demo" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon"></span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#demo" data-bs-slide="next">
+          <span class="carousel-control-next-icon"></span>
+        </button>
+      </div>
+     
+      <!-- Pagination -->  
+      <div class="container mt-3">
+        <ul class="pagination">
+          <li class="page-item active"><a class="page-link" href="index.html">Home</a></li>
+          <li class="page-item"><a class="page-link" href="timeline.html">Timeline of the ISS</a></li>
+          <li class="page-item"><a class="page-link" href="astro-pi.html">Astro-Pi</a></li>
+          <li class="page-item"><a class="page-link" href="timeline.html">Next</a></li>
+        </ul>
+      </div>
+      
+      
+
+
+
+  
+
+
+      
+          
+      
+          
+    
+    
+    
+    
+    
+    
+    
+    <!-- Bootstrap JS and dependencies -->
+<script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.5.4/dist/umd/popper.min.js"></script>
+<script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+ 
+ </body>
